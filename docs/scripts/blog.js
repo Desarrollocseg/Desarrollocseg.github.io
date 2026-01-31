@@ -12,8 +12,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
 function toggleText(button) {
     // Encuentra el elemento .desplegar más cercano al botón que fue clicado
-    const desplegar = button.previousElementSibling; // El div "desplegar" está justo antes del botón
-
+     const desplegar = button.previousElementSibling;   
     // Cambia entre mostrar y ocultar el contenido
     if (desplegar.style.display === "none" || desplegar.style.display === "") {
         desplegar.style.display = "block";  // Muestra el contenido
@@ -23,3 +22,4 @@ function toggleText(button) {
         button.textContent = "Leer más";  // Cambia el texto del botón
     }
 }
+
